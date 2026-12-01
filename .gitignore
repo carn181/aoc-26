@@ -1,0 +1,11 @@
+# direnv / nix-direnv
+.direnv/
+
+# nix build outputs
+result
+result-*
+
+# Zig build artifacts
+.zig-cache/
+zig-cache/
+zig-out/
