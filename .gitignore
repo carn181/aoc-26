@@ -9,3 +9,5 @@ result-*
 .zig-cache/
 zig-cache/
 zig-out/
+
+input.txt
